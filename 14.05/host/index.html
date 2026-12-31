@@ -10,8 +10,8 @@
 html,body{height:100%}
 body{
   font:16px/1.4 "Segoe UI","SF Pro Display","Helvetica Neue",system-ui,sans-serif;
-  color:#ffe566;
-  background:#1848c8;
+  color:#4ade80;
+  background:#0b2b18;
   min-height:100%;
   overflow-x:hidden;
 }
@@ -35,48 +35,48 @@ body{
 }
 .ver-pill{
   position:fixed;top:1rem;right:24.2rem;z-index:30;
-  padding:.38rem 1.05rem;border-radius:999px;background:#1239a8;
-  border:2px solid #ffe566;color:#ffe566;font-size:1rem;font-weight:800;
+  padding:.38rem 1.05rem;border-radius:999px;background:#0e3a21;
+  border:2px solid #22c55e;color:#4ade80;font-size:1rem;font-weight:800;
   letter-spacing:.02em;
 }
 #homeCard{
   width:min(860px,100%);margin:0 auto;padding:1.7rem 2.6rem 1.5rem;text-align:center;
-  background:#1239a8;border:2px solid #2a5fd4;border-radius:26px;
+  background:#0e3a21;border:2px solid #1f7a44;border-radius:26px;
   display:-webkit-box;display:-webkit-flex;display:flex;
   -webkit-flex-direction:column;flex-direction:column;
 }
 .home-deco{text-align:center;margin-bottom:.9rem;-webkit-box-ordinal-group:0;order:-2}
 .home-title{
-  font-size:3.9rem;font-weight:900;letter-spacing:.01em;line-height:1.05;color:#ffe566;
+  font-size:3.9rem;font-weight:900;letter-spacing:.01em;line-height:1.05;color:#4ade80;
 }
 .home-title .wk{color:#fff;-webkit-text-fill-color:#fff}
 .home-div{
   display:-webkit-box;display:-webkit-flex;display:flex;
   -webkit-align-items:center;align-items:center;
   -webkit-justify-content:center;justify-content:center;
-  margin:.7rem auto 0;color:#ffe566;
+  margin:.7rem auto 0;color:#22c55e;
 }
-.home-div i{display:block;width:150px;height:2px;background:#ffe566;border-radius:2px;margin:0 .5rem;opacity:.85}
+.home-div i{display:block;width:150px;height:2px;background:#22c55e;border-radius:2px;margin:0 .5rem;opacity:.85}
 .home-div .home-lock{display:block;width:26px;height:26px}
 .startrow{width:100%;max-width:36rem;margin:.4rem auto .7rem;-webkit-box-ordinal-group:0;order:-1}
 #run{
   display:block;position:relative;width:100%;border:0;border-radius:999px;
-  background:#ffe566;
-  color:#1239a8;font:inherit;font-size:2.25rem;font-weight:800;padding:1.05rem 3.4rem;letter-spacing:.01em;
+  background:#22c55e;
+  color:#07150c;font:inherit;font-size:2.25rem;font-weight:800;padding:1.05rem 3.4rem;letter-spacing:.01em;
   cursor:pointer;
 }
 #run:disabled{opacity:.75;cursor:default}
 button:focus,.mini:focus,a:focus{outline:3px solid #fff;outline-offset:2px}
 .settings .mini{cursor:pointer}
-#run.retry{background:#ffd000}
+#run.retry{background:#16a34a}
 #sub{margin:.75rem 0 0;color:#d7e2ff;font-size:1.15rem;font-weight:700}
 #homeInfo{
   width:min(860px,100%);margin:1rem auto 0;padding:1rem 1.6rem .95rem;text-align:center;
-  background:#1239a8;border:2px solid #2a5fd4;border-radius:22px;
+  background:#0e3a21;border:2px solid #1f7a44;border-radius:22px;
 }
 #homeInfo .label,#loaderInfo .label{
   margin:0 0 .55rem;font-size:1.02rem;font-weight:800;letter-spacing:.14em;
-  text-transform:uppercase;color:#ffe566;
+  text-transform:uppercase;color:#4ade80;
 }
 .hi-row{
   display:-webkit-box;display:-webkit-flex;display:flex;
@@ -84,14 +84,14 @@ button:focus,.mini:focus,a:focus{outline:3px solid #fff;outline-offset:2px}
   -webkit-justify-content:center;justify-content:center;margin:-.3rem;
 }
 .hi-chip{
-  margin:.35rem;padding:.5rem 1.15rem;border:1.5px solid #2a5fd4;border-radius:999px;
-  background:#1848c8;font-size:1.18rem;white-space:nowrap;
+  margin:.35rem;padding:.5rem 1.15rem;border:1.5px solid #1f7a44;border-radius:999px;
+  background:#0b2b18;font-size:1.18rem;white-space:nowrap;
 }
-.hi-chip .k{color:#ffe566;font-weight:800;margin-right:.45rem}
+.hi-chip .k{color:#4ade80;font-weight:800;margin-right:.45rem}
 .hi-chip b{color:#fff;font-weight:800}
 .hi-br{-webkit-flex-basis:100%;flex-basis:100%;width:100%;height:0}
-.hi-chip.ok{background:rgba(255,229,102,.16);border-color:#ffe566}
-.hi-chip.ok .k,.hi-chip.ok b{color:#ffe566}
+.hi-chip.ok{background:rgba(34,197,94,.16);border-color:#22c55e}
+.hi-chip.ok .k,.hi-chip.ok b{color:#4ade80}
 .hi-chip.off b{color:#b8c7ef}
 
 /* Loader */
@@ -106,30 +106,29 @@ button:focus,.mini:focus,a:focus{outline:3px solid #fff;outline-offset:2px}
 }
 #loader .postjb-card{
   width:min(860px,100%);margin:0 auto;padding:1.6rem 2.6rem 1.5rem;text-align:center;
-  background:#1239a8;border:2px solid #2a5fd4;border-radius:26px;
+  background:#0e3a21;border:2px solid #1f7a44;border-radius:26px;
 }
 #status.pill-run,#statusMsg .pill-run{
   display:block;width:100%;max-width:36rem;margin:.2rem auto .8rem;
   border:0;border-radius:999px;
-  background:#ffe566;
-  color:#1239a8;font-size:2.25rem;font-weight:800;padding:1.05rem 3.4rem;
+  background:#22c55e;
+  color:#07150c;font-size:2.25rem;font-weight:800;padding:1.05rem 3.4rem;
 }
 #status{display:none}
 body.running #status{display:block}
 #elapsedMsg{
-  margin:.7rem 0 .15rem;color:#ffe566;font-weight:800;font-size:1.9rem;
+  margin:.7rem 0 .15rem;color:#4ade80;font-weight:800;font-size:1.9rem;
   letter-spacing:.04em;display:none;font-variant-numeric:tabular-nums;
 }
-/* No live clock during jailbreak - only final time on done/fail */
 body.done #elapsedMsg,body.fail #elapsedMsg{display:block}
 #msg{display:none;margin:.1rem auto .55rem;font-size:1.9rem;font-weight:800;letter-spacing:.06em}
-#msg.ok{color:#ffe566}
+#msg.ok{color:#4ade80}
 #msg.bad{color:#ff8a8a}
 #successMsg,#failMsg{display:none;margin:.1rem auto .55rem;font-size:1.15rem;font-weight:800}
 #successMsg{
   width:100%;max-width:36rem;border:0;border-radius:999px;
-  background:#ffe566;
-  color:#1239a8;font-size:2.35rem;font-weight:800;letter-spacing:.02em;
+  background:#22c55e;
+  color:#07150c;font-size:2.35rem;font-weight:800;letter-spacing:.02em;
   padding:1rem 3.4rem;margin:.2rem auto .1rem;
   text-align:center;
 }
@@ -143,7 +142,7 @@ body.done #msg,body.done #successMsg{display:block}
 body.fail #msg,body.fail #failMsg{display:block}
 #loaderInfo{
   width:min(860px,100%);margin:1rem auto 0;padding:1rem 1.6rem .95rem;text-align:center;
-  background:#1239a8;border:2px solid #2a5fd4;border-radius:22px;
+  background:#0e3a21;border:2px solid #1f7a44;border-radius:22px;
 }
 #loaderInfo .label + .hi-row + .label{margin-top:.55rem}
 
@@ -151,32 +150,32 @@ body.fail #msg,body.fail #failMsg{display:block}
 .settings{
   position:fixed;top:0;right:0;bottom:0;width:23rem;z-index:40;
   overflow-y:auto;padding:1.35rem 1.25rem 1.8rem;text-align:left;
-  background:#1239a8;
-  border-left:1px solid rgba(255,229,102,.28);
+  background:#0e3a21;
+  border-left:1px solid rgba(34,197,94,.32);
 }
-.settings .label{margin:0 0 .85rem;font-size:1.15rem;font-weight:800;color:#ffe566;letter-spacing:.01em}
-.settings .label.slim{margin:1.15rem 0 .45rem;font-size:.92rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#ffe566}
+.settings .label{margin:0 0 .85rem;font-size:1.15rem;font-weight:800;color:#4ade80;letter-spacing:.01em}
+.settings .label.slim{margin:1.15rem 0 .45rem;font-size:.92rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#4ade80}
 .settings .hint{color:#d7e2ff;opacity:.9;font-size:.95rem;font-weight:700;margin:.45rem 0 0}
 .settings .opt{
   display:block;width:100%;min-height:3.3rem;padding:.85rem 1rem;margin:0;
   border-radius:14px;text-align:center;font:inherit;cursor:default;
-  background:rgba(255,229,102,.12);border:1.5px solid #ffe566;
-  color:#ffe566;
+  background:rgba(34,197,94,.12);border:1.5px solid #22c55e;
+  color:#4ade80;
 }
 .settings .opt .t{display:block;font-size:1.05rem;font-weight:800}
 .settings .opt .d{display:block;font-size:.92rem;color:#d7e2ff;margin-top:.2rem;font-weight:700}
 .settings .chip-row{margin:.35rem 0 0}
 .settings .mini{
   display:inline-block;margin:.25rem .25rem 0 0;padding:.45rem .75rem;border-radius:999px;
-  background:#1848c8;border:1.5px solid #2a5fd4;color:#ffe566;font-weight:800;font-size:.95rem;
+  background:#0b2b18;border:1.5px solid #1f7a44;color:#4ade80;font-weight:800;font-size:.95rem;
 }
-.settings .mini.on{background:#ffe566;color:#1239a8;border-color:#ffe566}
+.settings .mini.on{background:#22c55e;color:#07150c;border-color:#22c55e}
 
 #footer{
   position:fixed;left:0;right:23rem;bottom:.7rem;margin:0;padding:0;z-index:2;
   text-align:center;color:#d7e2ff;font-size:.95rem;font-weight:700;pointer-events:none;
 }
-#footer a{pointer-events:auto;color:#ffe566;text-decoration:none}
+#footer a{pointer-events:auto;color:#4ade80;text-decoration:none}
 #footer b{font-weight:800}
 
 #wrap,#out,#state,#ramBox,#spin{display:none!important}
@@ -186,7 +185,7 @@ body.running #loader,body.done #loader,body.fail #loader{display:-webkit-box;dis
 /* ===== UI: narrow screens - options move below the main card instead of disappearing ===== */
 @media (max-width:1100px){
   .wrap{padding:1.1rem 1.4rem 1.4rem}
-  .settings{position:static;width:min(860px,100%);margin:1rem auto 0;border:2px solid #2a5fd4;border-radius:22px}
+  .settings{position:static;width:min(860px,100%);margin:1rem auto 0;border:2px solid #1f7a44;border-radius:22px}
   .ver-pill{right:1rem}
   #footer{position:static;margin-top:1rem}
   .home-title{font-size:2.6rem}
@@ -226,7 +225,6 @@ body.running #loader,body.done #loader,body.fail #loader{display:-webkit-box;dis
   .rstep{padding:.3rem .85rem;font-size:.98rem}
 }
 
-
 .recent-head{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;gap:.5rem;margin:1.15rem 0 .45rem}
 .recent-head .label.slim{margin:0}
 .recent-head .mini{cursor:pointer;-webkit-user-select:none;user-select:none}
@@ -239,37 +237,36 @@ body.running #loader,body.done #loader,body.fail #loader{display:-webkit-box;dis
 .hrow .hdur{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:800}
 #historyEmpty{margin:.35rem 0 0;color:#c3d2f5;font-size:.9rem}
 #historyEmpty[hidden]{display:none!important}
-.settings .mini.model-pick.on{background:#ffe566;color:#1239a8;border-color:#ffe566}
+.settings .mini.model-pick.on{background:#22c55e;color:#07150c;border-color:#22c55e}
 #runSteps{display:none}
 body.running #runSteps,body.done #runSteps{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-justify-content:center;justify-content:center;-webkit-flex-wrap:wrap;flex-wrap:wrap;gap:.6rem;margin:.3rem 0 0}
 body.fail #runSteps{display:none!important}
-.rstep{padding:.38rem .95rem;border-radius:999px;font-size:1.02rem;font-weight:700;border:1px solid rgba(255,255,255,.22);color:#c3d2f5;background:rgba(18,57,168,.35)}
-.rstep.active{border-color:#ffe566;color:#ffe566;background:#1239a8;font-weight:700}
+.rstep{padding:.38rem .95rem;border-radius:999px;font-size:1.02rem;font-weight:700;border:1px solid rgba(255,255,255,.22);color:#c3d2f5;background:rgba(14,58,33,.45)}
+.rstep.active{border-color:#22c55e;color:#4ade80;background:#0e3a21;font-weight:700}
 .rstep.done{border-color:#5fe39a;color:#5fe39a;background:rgba(20,90,55,.45)}
 
-/* BLACK KONSOL: sade siyah-sarı tema (PS4 WebKit uyumlu) */
+/* LABİRENT CLUB: sade siyah-yaşıl tema (PS4 WebKit uyumlu) */
 body{background:#080808!important;color:#f2f2f2!important;}
-.card,.hero,#homeCard,#homeInfo,#loaderInfo,.postjb-card,.settings{background:#151515!important;border-color:#493b00!important;}
-.home-title,.label,.label.slim,.ver-pill,.home-div{color:#ffd400!important;}
-.home-div i{background:#ffd400!important;}
-#run,#b,#status,#successMsg{background:#ffd400!important;color:#080808!important;border-color:#ffd400!important;}
-.settings .opt,.settings .mini{border-color:#665300!important;}
-.settings .mini.on{background:#ffd400!important;color:#080808!important;}
-.hi-chip{background:#0b0b0b!important;border-color:#493b00!important;}
-.hi-chip .k{color:#ffd400!important;}
+.card,.hero,#homeCard,#homeInfo,#loaderInfo,.postjb-card,.settings{background:#121714!important;border-color:#1b4d2e!important;}
+.home-title,.label,.label.slim,.ver-pill,.home-div{color:#4ade80!important;}
+.home-div i{background:#22c55e!important;}
+#run,#b,#status,#successMsg{background:#22c55e!important;color:#080808!important;border-color:#22c55e!important;}
+.settings .opt,.settings .mini{border-color:#1f6b3d!important;}
+.settings .mini.on{background:#22c55e!important;color:#080808!important;}
+.hi-chip{background:#0b0e0c!important;border-color:#1b4d2e!important;}
+.hi-chip .k{color:#4ade80!important;}
 #footer{display:none!important;}
 
-/* BLACK KONSOL: GoldHEN durum etiketi gri */
+/* LABİRENT CLUB: GoldHEN durum etiketi gri */
 #plGoldhen .k,#plGoldhen #plGoldhenTag{color:#b8b8b8!important;}
 </style>
 </head>
 <body>
-<div id="bk-brand" style="position:fixed;top:16px;left:22px;z-index:9999;font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:900;letter-spacing:1px;color:#ffd400;text-shadow:0 0 8px rgba(255,212,0,.16);">BLACK KONSOL</div>
+<div id="bk-brand" style="position:fixed;top:16px;left:22px;z-index:9999;font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:900;letter-spacing:1px;color:#4ade80;text-shadow:0 0 8px rgba(74,222,128,.22);">LABİRENT CLUB</div>
 
 <script>window.__wobAutoStart=false;</script>
 <script>
 window.__fbShowWelcomeNow = function () {
-  // Welcome splash removed; keep the hook safe for any caller.
   try {
     if (typeof window.__fbOnDone === 'function') window.__fbOnDone();
     else document.body.className = 'done';
@@ -298,8 +295,8 @@ window.jailbreakSuccess = function () {
           <div class="home-div">
             <i></i>
             <svg class="home-lock" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-              <rect x="4.5" y="10.5" width="15" height="11" rx="2.5" fill="#ffe566"/>
-              <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" fill="none" stroke="#ffe566" stroke-width="2.2" stroke-linecap="round"/>
+              <rect x="4.5" y="10.5" width="15" height="11" rx="2.5" fill="#4ade80"/>
+              <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" fill="none" stroke="#4ade80" stroke-width="2.2" stroke-linecap="round"/>
               <circle cx="12" cy="15.3" r="1.6" fill="#fff"/>
               <rect x="11.3" y="15.8" width="1.4" height="3" rx=".7" fill="#fff"/>
             </svg>
@@ -330,8 +327,8 @@ window.jailbreakSuccess = function () {
         <div class="home-div">
           <i></i>
           <svg class="home-lock" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-            <rect x="4.5" y="10.5" width="15" height="11" rx="2.5" fill="#ffe566"/>
-            <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" fill="none" stroke="#ffe566" stroke-width="2.2" stroke-linecap="round"/>
+            <rect x="4.5" y="10.5" width="15" height="11" rx="2.5" fill="#4ade80"/>
+            <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" fill="none" stroke="#4ade80" stroke-width="2.2" stroke-linecap="round"/>
             <circle cx="12" cy="15.3" r="1.6" fill="#fff"/>
             <rect x="11.3" y="15.8" width="1.4" height="3" rx=".7" fill="#fff"/>
           </svg>
@@ -948,7 +945,6 @@ window.jailbreakSuccess = function () {
     if (elapsedMsgEl) elapsedMsgEl.textContent = '';
     if (statusEl) statusEl.textContent = 'Lütfen Bekleyin...';
     setRunStep(1);
-    /* Timer starts only when the real jailbreak chain begins (__fbStartElapsed). */
     detectInfo();
     if (isFw1404()) {
       window.selectedPayload = 'goldhen';
@@ -1052,9 +1048,7 @@ window.jailbreakSuccess = function () {
       } catch (e) {}
       return;
     }
-    /* Only log the final give-up - intermediate auto-retries clutter Recent. */
     if (statusEl) statusEl.textContent = 'Yeniden deneniyor (' + n + '/' + LIMIT + ')...';
-    /* Same short gap as origin/master (repo almost lands first try). */
     setTimeout(function () {
       try { location.reload(); } catch (e) {}
     }, 100);
@@ -1073,7 +1067,6 @@ window.jailbreakSuccess = function () {
     try { recordRun('ok'); } catch (eR) {}
     stopElapsed();
     try { if (typeof window.__fbSetPayload === 'function') window.__fbSetPayload(true); } catch (e) {}
-    /* Stay on the loader card showing the 3. Done state and elapsed time. */
     try { document.body.className = 'done'; } catch (eB) {}
     try { showLoader(); } catch (eL) {}
     try { detectInfo(); } catch (eI) {}
@@ -1162,7 +1155,6 @@ window.jailbreakSuccess = function () {
   btn.onkeydown = function(e){ var k=e.keyCode||e.which; if(k===13||k===32){ refreshPage(); if(e.preventDefault)e.preventDefault(); } };
 })();
 </script>
+```[cite: 1, 6]
 
-
-
-
+Commit-dən sonra səhifəni `Ctrl + F5` ilə yenilə (və ya gizli tabda aç) ki, `cache.appcache` köhnə sarı görünüşü saxlamasın[cite: 1, 6].
