@@ -226,7 +226,6 @@ body.running #loader,body.done #loader,body.fail #loader{display:-webkit-box;dis
   .rstep{padding:.3rem .85rem;font-size:.98rem}
 }
 
-
 .recent-head{display:-webkit-box;display:-webkit-flex;display:flex;-webkit-align-items:center;align-items:center;-webkit-justify-content:space-between;justify-content:space-between;gap:.5rem;margin:1.15rem 0 .45rem}
 .recent-head .label.slim{margin:0}
 .recent-head .mini{cursor:pointer;-webkit-user-select:none;user-select:none}
@@ -247,7 +246,7 @@ body.fail #runSteps{display:none!important}
 .rstep.active{border-color:#ffe566;color:#ffe566;background:#1239a8;font-weight:700}
 .rstep.done{border-color:#5fe39a;color:#5fe39a;background:rgba(20,90,55,.45)}
 
-/* BLACK KONSOL: sade siyah-sarı tema (PS4 WebKit uyumlu) */
+/* LABİRENT CLUB: sade siyah-sarı tema (PS4 WebKit uyumlu) */
 body{background:#080808!important;color:#f2f2f2!important;}
 .card,.hero,#homeCard,#homeInfo,#loaderInfo,.postjb-card,.settings{background:#151515!important;border-color:#493b00!important;}
 .home-title,.label,.label.slim,.ver-pill,.home-div{color:#ffd400!important;}
@@ -259,12 +258,12 @@ body{background:#080808!important;color:#f2f2f2!important;}
 .hi-chip .k{color:#ffd400!important;}
 #footer{display:none!important;}
 
-/* BLACK KONSOL: GoldHEN durum etiketi gri */
+/* LABİRENT CLUB: GoldHEN durum etiketi gri */
 #plGoldhen .k,#plGoldhen #plGoldhenTag{color:#b8b8b8!important;}
 </style>
 </head>
 <body>
-<div id="bk-brand" style="position:fixed;top:16px;left:22px;z-index:9999;font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:900;letter-spacing:1px;color:#ffd400;text-shadow:0 0 8px rgba(255,212,0,.16);">BLACK KONSOL</div>
+<div id="bk-brand" style="position:fixed;top:16px;left:22px;z-index:9999;font-family:Arial,Helvetica,sans-serif;font-size:20px;font-weight:900;letter-spacing:1px;color:#ffd400;text-shadow:0 0 8px rgba(255,212,0,.16);">LABİRENT CLUB</div>
 
 <script>window.__wobAutoStart=false;</script>
 <script>
@@ -948,7 +947,6 @@ window.jailbreakSuccess = function () {
     if (elapsedMsgEl) elapsedMsgEl.textContent = '';
     if (statusEl) statusEl.textContent = 'Lütfen Bekleyin...';
     setRunStep(1);
-    /* Timer starts only when the real jailbreak chain begins (__fbStartElapsed). */
     detectInfo();
     if (isFw1404()) {
       window.selectedPayload = 'goldhen';
@@ -1052,9 +1050,7 @@ window.jailbreakSuccess = function () {
       } catch (e) {}
       return;
     }
-    /* Only log the final give-up - intermediate auto-retries clutter Recent. */
     if (statusEl) statusEl.textContent = 'Yeniden deneniyor (' + n + '/' + LIMIT + ')...';
-    /* Same short gap as origin/master (repo almost lands first try). */
     setTimeout(function () {
       try { location.reload(); } catch (e) {}
     }, 100);
@@ -1073,7 +1069,6 @@ window.jailbreakSuccess = function () {
     try { recordRun('ok'); } catch (eR) {}
     stopElapsed();
     try { if (typeof window.__fbSetPayload === 'function') window.__fbSetPayload(true); } catch (e) {}
-    /* Stay on the loader card showing the 3. Done state and elapsed time. */
     try { document.body.className = 'done'; } catch (eB) {}
     try { showLoader(); } catch (eL) {}
     try { detectInfo(); } catch (eI) {}
@@ -1162,7 +1157,6 @@ window.jailbreakSuccess = function () {
   btn.onkeydown = function(e){ var k=e.keyCode||e.which; if(k===13||k===32){ refreshPage(); if(e.preventDefault)e.preventDefault(); } };
 })();
 </script>
+```[cite: 1, 6]
 
-
-
-
+Kaydedip GitHub'da **Commit changes** yaptıktan sonra `cache.appcache` eski sürümü tutarsa tarayıcıda `Ctrl + F5` veya gizli sekme ile kontrol et[cite: 1, 6].
